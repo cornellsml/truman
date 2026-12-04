@@ -4,7 +4,7 @@
   "description": "Base version of the Truman Platform",
   "repository": {
     "type": "git",
-    "url": "https://github.com/difrad/truman"
+    "url": "https://github.com/cornellsml/truman"
   },
   "author": "Dominic DiFranzo",
   "license": "MIT",
